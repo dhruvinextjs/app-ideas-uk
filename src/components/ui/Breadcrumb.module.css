@@ -1,0 +1,7 @@
+.nav { font-size: 0.875rem; font-weight: 600; letter-spacing: 0.02em; line-height: 1.5; }
+.list { display: flex; flex-wrap: wrap; align-items: center; }
+.item { display: inline-flex; align-items: center; }
+.item:not(:last-child)::after { content: '/'; margin-right: 5px; color: #fff; }
+.link { color: #fff; transition: color var(--transition); }
+.link:hover { color: var(--color-accent); }
+.current { color: var(--color-accent); }

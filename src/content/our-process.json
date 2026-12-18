@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Our Web and Mobile App Development Process",
+    "description": "At The App Ideas, We are always improving our process & that makes us unique. To learn more about website & mobile app process. Contact us now!",
+    "path": "/our-process"
+  },
+  "title": "Our 6 Steps Process",
+  "steps": [
+    {
+      "number": 1,
+      "icon": "document",
+      "color": "#e7962b",
+      "title": "Requirements Gathering & Analysis",
+      "description": "We attentively listen to our clients and understand the problems that we need to address with a comprehensive solution. We start by gathering all the requirements and analyzing them."
+    },
+    {
+      "number": 2,
+      "icon": "qa",
+      "color": "#e9b127",
+      "title": "Initial Meetings, Questions & Answers Session",
+      "description": "After gathering requirements we do a lot of brainstorming to understand the scope of the solution for specific customer problems. For this, we conduct team meetings, questions, and sessions to decide the particular trajectory we need to follow for building the software product."
+    },
+    {
+      "number": 3,
+      "icon": "clipboard",
+      "color": "#7ad7b6",
+      "title": "Project Estimation & Proposal Making",
+      "description": "At this stage, we have a total picture of the project requirements, time limit, and cost. Accordingly, we estimate the project cost and required time and resources. Finally, we create a proposal mentioning all the details corresponding to cost, development time, project deadline, schedule, and resources."
+    },
+    {
+      "number": 4,
+      "icon": "mobile",
+      "color": "#00a5ba",
+      "title": "Resource & Team Allocation, Project Setup",
+      "description": "After getting the final nod from the client we create a detailed plan of resource and team allocation. Following this, we create the setup and give responsibility to a project manager with specific recommendations for the entire project."
+    },
+    {
+      "number": 5,
+      "icon": "magnify",
+      "color": "#0085c5",
+      "title": "Daily/Weekly Updates & Improvements",
+      "description": "As the project continues rolling, we come with project updates at regular intervals ranging from weekly to monthly updates. Accordingly, we come with a specific plan of value addition and improvements for the project."
+    },
+    {
+      "number": 6,
+      "icon": "headset",
+      "color": "#00a5ba",
+      "title": "Project Hand Over, Deployment & Support",
+      "description": "When the development is finished and the software application is ready for deployment, we hand over the application to the client. We offer continuous post-development support and take responsibility for the successful deployment."
+    }
+  ]
+}

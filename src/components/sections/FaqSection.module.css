@@ -1,0 +1,67 @@
+/* ================= SECTION ================= */
+.section { padding: 72px 0 80px; background: var(--color-white); }
+.head { text-align: center; }
+.heading { display: inline-block; font-size: 1.375rem; font-weight: 600; line-height: 1.3; color: #111; }
+.heading::after {
+  content: ''; display: block; width: 65px; height: 3px; margin: 4px auto 0;
+  border-radius: 3px; background: #f7c820;
+}
+
+/* ================= LIST ================= */
+.list { max-width: 1160px; margin: 15px auto 0; }
+
+.item {
+  position: relative; padding: 24px 0; border-bottom: 1px solid #e3e3e3;
+  transition: padding 0.3s ease;
+}
+.item:last-child { border-bottom: 0; }
+.itemOpen { padding-bottom: 20px; }
+
+/* ---- question ---- */
+.q { margin: 0; font-size: 1.25rem; font-weight: 500; line-height: 1.3; color: #111; }
+.trigger {
+  display: block; width: 100%; padding: 0 56px 0 0; text-align: left;
+  font: inherit; color: inherit; background: none; cursor: pointer;
+  transition: color 0.25s ease;
+}
+.trigger:focus-visible { outline: 2px solid #5b1a78; outline-offset: 6px; border-radius: 4px; }
+
+/* ---- answer (smooth open / close) ---- */
+.panel {
+  display: grid; grid-template-rows: 0fr; visibility: hidden;
+  transition: grid-template-rows 0.35s ease, visibility 0s linear 0.35s;
+}
+.panelOpen { grid-template-rows: 1fr; visibility: visible; transition-delay: 0s; }
+.clip { min-height: 0; overflow: hidden; }
+.answer { max-width: 1050px; padding: 10px 56px 0 0; font-size: 0.9375rem; line-height: 2; color: #444; }
+.answer strong { font-weight: 700; color: #111; }
+
+/* ---- round + / − icon (always vertically centred in the whole item) ---- */
+.icon {
+  position: absolute; top: 50%; right: 0; width: 31px; height: 31px; margin-top: -15.5px;
+  padding: 0; cursor: pointer; background: #fff; border: 1px solid #efefef; border-radius: 50%;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+.icon::before, .icon::after {
+  content: ''; position: absolute; top: 50%; left: 50%; width: 11px; height: 1.6px;
+  margin: -0.8px 0 0 -5.5px; background: #111; border-radius: 2px;
+  transition: transform 0.3s ease;
+}
+.icon::after { transform: rotate(90deg); }          /* + */
+.itemOpen .icon::after { transform: rotate(0deg); } /* − */
+
+@media (hover: hover) and (pointer: fine) {
+  .trigger:hover { color: #5b1a78; }
+  .item:hover .icon { background: #fff8dc; border-color: #f7c820; }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 767px) {
+  .section { padding: 56px 0 64px; }
+  .item { padding: 18px 0; }
+  .itemOpen { padding-bottom: 16px; }
+  .q { font-size: 1.0625rem; }
+  .trigger { padding-right: 44px; }
+  .answer { padding-right: 44px; font-size: 0.9375rem; line-height: 1.8; }
+  .icon { width: 28px; height: 28px; margin-top: -14px; }
+}

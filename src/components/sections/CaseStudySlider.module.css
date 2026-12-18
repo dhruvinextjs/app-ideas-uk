@@ -1,0 +1,121 @@
+/* ================= SECTION ================= */
+.section { padding: 72px 0 80px; background: #fdf7ff; }
+.head { max-width: 520px; margin-inline: auto; text-align: center; }
+.heading { display: inline-block; font-size: 1.375rem; font-weight: 600; line-height: 1.3; color: #111; }
+.heading::after {
+  content: ''; display: block; width: 65px; height: 3px; margin: 12px auto 0;
+  border-radius: 3px; background: #f7c820;
+}
+.intro { margin-top: 16px; font-size: 0.875rem; line-height: 1.8; color: #222; }
+
+/* ================= CARD + SLIDES ================= */
+.card {
+  max-width: 1160px; margin: 34px auto 0; padding: 22px 22px 23px;
+  background: #fff; border-radius: 12px; box-shadow: 0 4px 22px rgba(60, 20, 90, 0.09);
+}
+.slides { display: grid; }                      /* every slide sits in the same cell → card is as tall as the tallest slide */
+.slide {
+  grid-area: 1 / 1;
+  display: grid; grid-template-columns: 1fr; row-gap: 28px; column-gap: 14px;
+  opacity: 0; visibility: hidden; transform: translateX(30px);
+  transition: opacity 0.5s ease, transform 0.5s ease, visibility 0s linear 0.5s;
+}
+.slideActive { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+
+/* ================= LEFT ================= */
+.left { min-width: 0; }
+.tag { font-size: 0.6875rem; font-weight: 600; line-height: 1.4; text-transform: uppercase; color: #7a1a82; }
+.title { margin-top: 22px; font-size: 1.25rem; font-weight: 700; line-height: 1.3; color: #3b0f5c; }
+.label { margin-top: 11px; font-size: 0.8125rem; font-weight: 700; line-height: 1.4; text-transform: uppercase; color: #7a1a82; }
+.title + .label { margin-top: 13px; }
+.text { margin-top: 9px; font-size: 0.9375rem; line-height: 1.85; color: #222; }
+
+.stat {
+  width: fit-content; margin-top: 20px; padding: 18px 16px;
+  background: #fff3ff; border: 1px solid #b9a4be; border-radius: 8px;
+}
+.statValue { display: block; font-size: 1.75rem; font-weight: 700; line-height: 1.2; color: #3b0f5c; }
+.statLabel { display: block; margin-top: 18px; font-size: 0.875rem; line-height: 1.4; text-transform: uppercase; color: #6b1a7a; }
+
+/* ================= RIGHT ================= */
+.right { display: flex; flex-direction: column; min-width: 0; }
+.method { font-size: 0.875rem; font-weight: 700; line-height: 1.3; text-transform: uppercase; color: #3b0f5c; }
+
+/* horizontal timeline */
+.steps { position: relative; display: flex; justify-content: space-between; gap: 8px; margin: 22px 0 28px; }
+.steps::before {                                  /* the thin line behind the circles */
+  content: ''; position: absolute; top: 19px; left: 42px; right: 42px; height: 1px; background: #d9d9d9;
+}
+.step { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.stepIcon {
+  position: relative; z-index: 1; display: grid; place-items: center; width: 39px; height: 39px;
+  color: #7a1a82; background: #fff; border: 1px solid #c9a0d0; border-radius: 50%;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+.stepIcon svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.stepTitle { margin-top: 6px; font-size: 0.9375rem; font-weight: 700; line-height: 1.3; color: #111; }
+.stepDesc { max-width: 84px; margin-top: 11px; font-size: 0.75rem; line-height: 1.8; color: #222; }
+
+@media (hover: hover) and (pointer: fine) {
+  .step:hover .stepIcon { background: #7a1a82; border-color: #7a1a82; color: #fff; transform: translateY(-3px); }
+}
+
+/* business outcome box */
+.outcome {
+  position: relative; margin-top: auto; padding: 16px 82px 14px 15px;
+  background: #fdf0ff; border: 1px solid #b9a4be; border-radius: 10px;
+}
+.outcomeTitle { font-size: 0.875rem; font-weight: 700; line-height: 1.3; text-transform: uppercase; color: #3b0f5c; }
+.outcomeText { margin-top: 11px; font-size: 0.9375rem; line-height: 1.65; color: #7a1a82; }
+.go {
+  position: absolute; top: 14px; right: 15px; display: grid; place-items: center;
+  width: 52px; height: 52px; color: #111; background: #f6c000; border-radius: 50%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+a.go:hover { transform: scale(1.08); box-shadow: 0 8px 18px rgba(246, 192, 0, 0.4); }
+a.go:focus-visible { outline: 2px solid #3b0f5c; outline-offset: 3px; }
+
+/* ================= DOTS + BUTTON ================= */
+.dots { display: flex; justify-content: center; gap: 8px; margin-top: 29px; }
+.dot { position: relative; width: 10px; height: 10px; padding: 0; background: #c8c8c8; border-radius: 50%; transition: background-color 0.3s ease, transform 0.3s ease; }
+.dot::after { content: ''; position: absolute; inset: -8px; }          /* bigger tap area */
+.dotActive { background: #f6c000; transform: scale(1.1); }
+.dot:focus-visible { outline: 2px solid #3b0f5c; outline-offset: 3px; }
+
+.ctaWrap { display: flex; justify-content: center; margin-top: 30px; }
+.ctaWrap .cta { min-height: 48px; padding: 0 28px; font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+
+/* ================= RESPONSIVE ================= */
+@media (min-width: 640px) {
+  .title { font-size: 1.375rem; }
+}
+@media (min-width: 960px) {
+  .section { padding: 80px 0 88px; }
+  .slide { grid-template-columns: minmax(0, 0.855fr) minmax(0, 1fr); row-gap: 0; }
+  .title { font-size: 1.5rem; }
+  .text { line-height: 2; }
+}
+
+/* phones: timeline becomes vertical */
+@media (max-width: 599px) {
+  .section { padding: 56px 0 64px; }
+  .card { padding: 18px 16px 20px; }
+  .text { line-height: 1.8; }
+  .stat { width: 100%; }
+
+  .steps { flex-direction: column; gap: 0; margin: 20px 0 24px; }
+  .steps::before { display: none; }
+  .step {
+    display: grid; grid-template-columns: 39px 1fr; column-gap: 14px;
+    align-items: start; text-align: left; padding-bottom: 20px;
+  }
+  .step:not(:last-child)::after {
+    content: ''; position: absolute; left: 19px; top: 39px; bottom: 0; width: 1px; background: #d9d9d9;
+  }
+  .stepIcon { grid-row: 1 / 3; }
+  .stepTitle { margin-top: 8px; }
+  .stepDesc { max-width: none; margin-top: 4px; }
+
+  .outcome { padding-right: 76px; }
+  .go { width: 46px; height: 46px; }
+}

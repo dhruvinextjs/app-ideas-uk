@@ -1,0 +1,65 @@
+.header { position: absolute; inset: 0 0 auto 0; z-index: 50; color: var(--color-text-on-dark); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: var(--header-height); }
+.logo img { height: 46px; width: auto; }
+
+/* nav is as tall as the bar, so the mouse never "falls out" between the link and the panel */
+.nav { display: none; align-self: stretch; }
+.list { display: flex; align-items: stretch; gap: 26px; height: 100%; }
+.item { position: relative; display: flex; align-items: center; }
+.itemMega { position: static; }                 /* the big panel is positioned against the header */
+
+.link {
+  display: inline-flex; align-items: center; gap: 4px; padding: 10px 0;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  transition: color var(--transition);
+}
+.link svg { transition: transform var(--transition); }
+.link:hover { color: var(--color-accent); }
+.item:hover > .link, .item:focus-within > .link { color: var(--color-accent); }
+.item:hover > .link svg, .item:focus-within > .link svg { transform: rotate(180deg); }
+
+/* ---------- small dropdown (other menu items) ---------- */
+.dropdown {
+  position: absolute; top: 100%; left: -14px; min-width: 220px; padding: 8px;
+  background: var(--color-primary-800); border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-md); box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  opacity: 0; visibility: hidden; transform: translateY(6px);
+  transition: opacity var(--transition), transform var(--transition), visibility var(--transition);
+}
+.item:hover .dropdown, .item:focus-within .dropdown { opacity: 1; visibility: visible; transform: none; }
+.dropLink { display: block; padding: 10px 12px; border-radius: var(--radius-sm); font-size: 0.85rem; transition: background var(--transition), color var(--transition); }
+.dropLink:hover { background: var(--color-glass); color: var(--color-accent); }
+
+/* ---------- MEGA MENU (full-width white panel) ---------- */
+.megaWrap {
+  --open: 0;                                      /* read by MegaMenu to fade its items in one by one */
+  position: absolute; top: 100%; left: 0; right: 0; z-index: 60;
+  opacity: 0; visibility: hidden; transform: translateY(8px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+}
+.itemMega:hover .megaWrap, .itemMega:focus-within .megaWrap {
+  --open: 1; opacity: 1; visibility: visible; transform: none;
+}
+
+.actions { display: flex; align-items: center; gap: 12px; }
+.cta { display: none; }
+.burger { display: inline-flex; padding: 6px; }
+
+.mobile {
+  position: absolute; top: var(--header-height); left: 0; right: 0; max-height: calc(100vh - var(--header-height));
+  overflow-y: auto; background: var(--color-primary-950); border-top: 1px solid var(--color-glass-border);
+  padding: 12px 0 24px; display: none;
+}
+.mobileOpen { display: block; }
+.mLink { display: block; padding: 12px 0; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.mSub { padding: 0 0 8px 14px; }
+.mSub a { display: block; padding: 7px 0; font-size: 0.88rem; color: var(--color-text-muted-on-dark); }
+.mCta { margin-top: 12px; width: 100%; }
+
+@media (min-width: 640px) { .cta { display: inline-flex; } .mCta { display: none; } }
+@media (min-width: 1100px) {
+  .nav { display: block; }
+  .burger { display: none; }
+  .mobile, .mobileOpen { display: none; }
+}
+@media (min-width: 1100px) and (max-width: 1240px) { .list { gap: 18px; } }

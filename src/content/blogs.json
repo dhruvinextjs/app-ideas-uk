@@ -1,0 +1,41 @@
+{
+  "title": "Our Latest Blogs",
+  "items": [
+    {
+      "id": "how-much-does-it-cost-to-develop-e-learning-app",
+      "slug": "how-much-does-it-cost-to-develop-e-learning-app",
+      "title": "How much Does it cost to develop E-Learning App?",
+      "excerpt": "Discover how transitioning your aging companion to a whole…",
+      "category": "App Ideas",
+      "author": "Chirag Panchal",
+      "date": "2026-03-25",
+      "readTime": 5,
+      "image": {
+        "src": "/images/blog/blog-1.jpg",
+        "alt": "Business team reviewing the cost of developing an e-learning app"
+      }
+    },
+    {
+      "id": "blog-2",
+      "slug": "blog-2-slug",
+      "title": "Second blog title",
+      "excerpt": "Short description of the second blog…",
+      "category": "App Ideas",
+      "author": "Chirag Panchal",
+      "date": "2026-03-25",
+      "readTime": 5,
+      "image": { "src": "/images/blog/blog-2.jpg", "alt": "Describe the image" }
+    },
+    {
+      "id": "blog-3",
+      "slug": "blog-3-slug",
+      "title": "Third blog title",
+      "excerpt": "Short description of the third blog…",
+      "category": "App Ideas",
+      "author": "Chirag Panchal",
+      "date": "2026-03-25",
+      "readTime": 5,
+      "image": { "src": "/images/blog/blog-3.jpg", "alt": "Describe the image" }
+    }
+  ]
+}

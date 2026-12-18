@@ -1,0 +1,43 @@
+.hero { padding: calc(var(--header-height) + 40px) 0 40px; }
+.grid { display: grid; grid-template-columns: 1fr; gap: 56px; align-items: center; }
+.content { order: -1; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.title { font-size: var(--fs-h1); line-height: 1.12; font-weight: 800; letter-spacing: -0.015em; hyphens: manual; }
+.highlight { color: var(--color-accent); }
+.desc { max-width: 560px; font-size: 0.95rem; line-height: 1.7; color: var(--color-text-muted-on-dark); }
+.desc strong { color: var(--color-white); font-weight: 600; }
+.cta { margin-top: 8px; }
+
+.visual { position: relative; padding: 24px 0; }
+.frame { background: var(--color-white); border-radius: var(--radius-md); overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); }
+.frame img { width: 100%; }
+
+.chip {
+  position: absolute; display: flex; align-items: center; gap: 12px; padding: 10px 16px 10px 10px;
+  background: rgba(34, 10, 62, 0.95); border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-md); backdrop-filter: blur(8px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+}
+.chipIcon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); color: var(--color-primary-300); flex: none; }
+.chipTitle { display: block; font-size: 0.78rem; font-weight: 600; line-height: 1.2; }
+.chipSub { display: block; font-size: 0.66rem; opacity: 0.75; }
+@media (max-width: 639px) {
+  .chip { padding: 6px 10px 6px 6px; gap: 8px; }
+  .chipIcon { width: 26px; height: 26px; border-radius: 7px; }
+  .chipTitle { font-size: 0.66rem; }
+  .chipSub { font-size: 0.56rem; }
+  .left { left: -2%; }
+  .top { right: 0; }
+  .bottom { right: 0; }
+}
+.left .chipSub { color: #7be0d0; opacity: 1; }
+.top { top: 0; right: 4%; }
+.left { top: 42%; left: -3%; }
+.bottom { bottom: 0; right: -2%; }
+
+@media (min-width: 1024px) {
+  .grid { grid-template-columns: 1.08fr 1fr; gap: 72px; }
+  .content { order: 0; }
+  .left { left: -8%; }
+  .top { right: 0; top: 4px; }
+  .bottom { right: -4%; bottom: 8px; }
+}

@@ -1,0 +1,44 @@
+.section { padding: 72px 0 96px; background: var(--color-white); }
+.title { position: relative; width: fit-content; margin: 0 auto 56px; padding-bottom: 14px; text-align: center; font-size: clamp(1.25rem, 1rem + 1vw, 1.6rem); font-weight: 600; }
+.title::after { content: ''; position: absolute; left: 50%; bottom: 0; width: 110px; height: 3px; transform: translateX(-50%); border-radius: 3px; background: var(--color-accent); }
+
+.wrap { position: relative; display: grid; grid-template-columns: 1fr; gap: 0; max-width: 1020px; margin-inline: auto; }
+
+.tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px; position: relative; z-index: 2; }
+.tab {
+  position: relative; display: flex; align-items: center; gap: 14px; width: 100%; min-height: 86px; padding: 14px 16px; text-align: left;
+  background: var(--color-white); border-radius: 12px; color: var(--color-text);
+  box-shadow: 0 10px 30px rgba(40, 15, 70, 0.14);
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+}
+.tab:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(40, 15, 70, 0.2); }
+.tabActive, .tabActive:hover { background: linear-gradient(90deg, #e2b3fa 0%, #f1d4fc 45%, #ffffff 100%); }
+.tabIcon svg { width: 28px; height: 28px; }
+.tabIcon { display: grid; place-items: center; flex: none; width: 30px; color: var(--color-text); }
+.tabLabel { flex: 1; padding-right: 26px; min-width: 0; font-size: 0.82rem; font-weight: 600; line-height: 1.3; }
+.tabNum { position: absolute; right: 12px; bottom: 4px; font-size: 1.6rem; font-weight: 700; line-height: 1; color: #c9c9cc; user-select: none; }
+.tabArrow { position: absolute; top: 10px; right: 10px; display: grid; place-items: center; width: 17px; height: 17px; border: 1.3px solid var(--color-text); border-radius: 50%; }
+
+.panel { padding: 40px 28px 44px; color: var(--color-white); background: #32094a; border-radius: 12px; }
+.panel[hidden] { display: none; }
+.heading { font-size: clamp(1.25rem, 1rem + 1vw, 1.6rem); line-height: 1.3; font-weight: 700; }
+.highlight { color: var(--color-accent); }
+.text { margin-top: 18px; display: grid; gap: 18px; font-size: 0.8rem; line-height: 1.75; color: rgba(255, 255, 255, 0.88); }
+.text strong { color: var(--color-white); font-weight: 700; }
+.features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 16px; margin-top: 30px; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.18); }
+.feature { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; font-size: 0.78rem; }
+
+@media (min-width: 640px) { .features { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 900px) {
+  .tabIcon { width: 40px; }
+  .tabIcon svg { width: 34px; height: 34px; }
+  .tabNum { right: 18px; bottom: 6px; font-size: 2.6rem; }
+  .tabLabel { padding-right: 0; }
+  .tabs { margin-bottom: 0; }
+  .wrap { grid-template-columns: 410px 1fr; grid-template-rows: 1fr; align-items: center; }
+  .tabs { grid-column: 1; grid-row: 1; grid-template-columns: 1fr; gap: 15px; padding-block: 22px; }
+  .panel {
+    grid-column: 1 / -1; grid-row: 1; margin-left: 78px; padding: 52px 40px 52px 362px;
+    border-radius: 0; min-height: 100%;
+  }
+}

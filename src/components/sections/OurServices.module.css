@@ -1,0 +1,135 @@
+/* ================= SECTION ================= */
+.section { padding: 72px 0 88px; background: var(--color-white); }
+.head { max-width: 720px; margin-inline: auto; text-align: center; }
+.heading { display: inline-block; font-size: 1.375rem; font-weight: 600; line-height: 1.3; color: #111; }
+.heading::after {
+  content: ''; display: block; width: 65px; height: 3px; margin: 12px auto 0;
+  border-radius: 3px; background: #f7c820;
+}
+.intro { margin-top: 18px; font-size: 0.875rem; line-height: 1.7; color: #222; }
+
+/* ================= GRID ================= */
+.grid {
+  --card-h: 330px;
+  display: grid; grid-template-columns: 1fr; gap: 20px;
+  max-width: 1160px; margin: 56px auto 0;
+}
+
+/* ================= CARD ================= */
+.card {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: flex; align-items: center; justify-content: center;
+  height: var(--card-h);
+  background: var(--color-white);
+  border: 1px solid #e3e3e3; border-radius: 22px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.card:is(:hover, :focus-within) {
+  transform: translateY(-4px);
+  border-color: transparent;
+  box-shadow: 0 18px 38px rgba(72, 22, 84, 0.28);
+}
+.card:has(.link:focus-visible) { outline: 2px solid #f7c820; outline-offset: 3px; }
+
+/* ---- decor: lavender blob (top-left) ---- */
+.blob {
+  position: absolute; top: 0; left: 0; z-index: -2; width: 57%; aspect-ratio: 176 / 122;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 176 122'%3E%3Cpath fill='%23d7cce6' d='M0 0H174C175 14 168 30 154 37C141 43 126 40 117 31C108 22 100 12 85 12C70 12 64 24 56 35C50 43 42 46 35 44C24 42 12 37 0 36ZM0 50C13 58 19 72 15 86C12 98 6 110 0 121Z'/%3E%3C/svg%3E") no-repeat 0 0 / 100% 100%;
+}
+
+/* ---- HOVER EFFECT: purple liquid rises with moving waves ---- */
+.liquid {
+  position: absolute; inset: 0; z-index: -1; will-change: transform;
+  background: linear-gradient(180deg, #461753 0%, #6b036b 100%);
+  transform: translateY(calc(100% + 34px));
+  transition: transform 0.9s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+.card:is(:hover, :focus-within) .liquid { transform: translateY(0); }
+
+.liquid::before, .liquid::after {
+  content: ''; position: absolute; left: 0; right: 0; height: 24px;
+  background-repeat: repeat-x; animation-play-state: paused;
+}
+/* back wave (lighter, slower, opposite direction) */
+.liquid::before {
+  top: -29px; background-size: 160px 24px; animation: waveBack 3.6s linear infinite;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 24' preserveAspectRatio='none'%3E%3Cpath fill='%238a3a9a' fill-opacity='.45' d='M0 12C26 24 54 24 80 12S134 0 160 12V24H0Z'/%3E%3C/svg%3E");
+}
+/* front wave (same colour as top of the gradient) */
+.liquid::after {
+  top: -23px; background-size: 120px 24px; animation: waveFront 2.4s linear infinite;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 24' preserveAspectRatio='none'%3E%3Cpath fill='%23461753' d='M0 12C20 0 40 0 60 12S100 24 120 12V24H0Z'/%3E%3C/svg%3E");
+}
+.card:is(:hover, :focus-within) .liquid::before,
+.card:is(:hover, :focus-within) .liquid::after { animation-play-state: running; }
+
+@keyframes waveFront { to { background-position-x: -120px; } }
+@keyframes waveBack  { to { background-position-x: 160px; } }
+
+/* ================= CONTENT ================= */
+.content {
+  position: relative; z-index: 1; width: 100%; padding: 24px 28px;
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+}
+.icon {
+  width: 48px; height: 48px; object-fit: contain;
+  transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.card:is(:hover, :focus-within) .icon { transform: translateY(-2px) scale(1.07); }
+
+.title {
+  margin-top: 32px; font-size: 1rem; font-weight: 700; line-height: 1.3;
+  text-transform: uppercase; color: #111;
+  transition: color 0.35s ease 0.15s;
+}
+.card:is(:hover, :focus-within) .title { color: #fff; }
+
+/* whole card clickable, anchor text = title (good for SEO) */
+.link { color: inherit; text-decoration: none; }
+.link:focus-visible { outline: none; }
+.link::after { content: ''; position: absolute; inset: 0; z-index: 2; }
+
+/* ---- descriptions: short one collapses, full one expands ---- */
+.excerptWrap, .fullWrap { display: grid; width: 100%; transition: grid-template-rows 0.6s cubic-bezier(0.3, 0.7, 0.2, 1); }
+.excerptWrap { grid-template-rows: 1fr; }
+.fullWrap { grid-template-rows: 0fr; }
+.clip { min-height: 0; overflow: hidden; }
+
+.desc { padding-top: 12px; margin-inline: auto; font-size: 0.8125rem; line-height: 1.65; color: #1c1c1c; transition: opacity 0.3s ease, color 0.35s ease 0.15s; }
+.excerpt { max-width: 66%; opacity: 1; }
+.full { max-width: 90%; opacity: 0; }
+.full strong { font-weight: 700; }
+
+.card:is(:hover, :focus-within) .excerptWrap { grid-template-rows: 0fr; }
+.card:is(:hover, :focus-within) .excerpt { opacity: 0; }
+.card:is(:hover, :focus-within) .fullWrap { grid-template-rows: 1fr; }
+.card:is(:hover, :focus-within) .full { opacity: 1; transition-delay: 0.25s; }
+.card:is(:hover, :focus-within) .desc { color: rgba(255, 255, 255, 0.92); }
+.card:is(:hover, :focus-within) .full strong { color: #fff; }
+
+/* ================= RESPONSIVE ================= */
+@media (min-width: 640px) {
+  .grid { grid-template-columns: repeat(2, 1fr); --card-h: 350px; }
+}
+@media (min-width: 1024px) {
+  .section { padding: 88px 0 100px; }
+  .grid { grid-template-columns: repeat(3, 1fr); --card-h: 350px; }
+}
+@media (min-width: 1200px) {
+  .grid { --card-h: 316px; }
+}
+
+/* Touch devices have no hover → show the full text, keep white card */
+@media (hover: none) {
+  .grid { --card-h: auto; }
+  .card { height: auto; min-height: 280px; }
+  .card:is(:hover, :focus-within) { transform: none; box-shadow: none; border-color: #e3e3e3; }
+  .excerptWrap { grid-template-rows: 0fr; }
+  .excerpt { opacity: 0; }
+  .fullWrap { grid-template-rows: 1fr; }
+  .full { opacity: 1; }
+  .card:is(:hover, :focus-within) .liquid { transform: translateY(calc(100% + 34px)); }
+  .card:is(:hover, :focus-within) .title { color: #111; }
+  .card:is(:hover, :focus-within) .desc { color: #1c1c1c; }
+  .card:is(:hover, :focus-within) .full strong { color: inherit; }
+}

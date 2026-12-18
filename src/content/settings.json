@@ -1,0 +1,89 @@
+{
+  "name": "The App Ideas",
+  "description": "The App Ideas is a next-gen AI agency building bespoke AI development, intelligent automation and custom software for UK businesses.",
+  "email": "hello@theappideas.com",
+  "twitterHandle": "@theappideas",
+  "logo": "/images/logo.svg",
+  "ogImage": "/images/og-image.png",
+  "social": [],
+  "headerCta": {
+    "label": "Get a Quote",
+    "href": "/contact-us"
+  },
+  "navigation": [
+    {
+      "label": "Company",
+      "href": "/company",
+       "mega": {
+      "items": [
+        { "label": "About Us", "description": "Scale across Android devices", "href": "/about-us", "icon": "about", "color": "#eeb3df" },
+        { "label": "Our Process", "description": "Custom themes & plugins", "href": "/our-process", "icon": "process", "color": "#a2e3bd" },
+        { "label": "Our Team", "description": "Unlock smarter experiences", "href": "/our-team", "icon": "team", "color": "#fed774" },
+        { "label": "Testimonial", "description": "Native performance on iPhone", "href": "/testimonials", "icon": "testimonial", "color": "#fd8b75" },
+        { "label": "Careers", "description": "Power back-end solutions", "href": "/careers", "icon": "careers", "color": "#8fd9e9" },
+        { "label": "Life At Tai", "description": "Hands-free user engagement", "href": "/life-at-tai", "icon": "life", "color": "#b4de88" }
+      ],
+      "title": "Would you like to execute any project?",
+      "cta": { "label": "Contact Us", "href": "/contact-us" }
+    }
+    },
+    {
+      "label": "Services",
+      "href": "/services",
+      "children": [
+        {
+          "label": "AI Development",
+          "href": "/services/ai-development"
+        },
+        {
+          "label": "AI Chatbots",
+          "href": "/services/ai-chatbot"
+        },
+        {
+          "label": "Workflow Automation",
+          "href": "/services/ai-workflow-automation"
+        }
+      ]
+    },
+    {
+      "label": "Hire Us",
+      "href": "/hire-us",
+      "children": [
+        {
+          "label": "Hire AI Developers",
+          "href": "/hire-us/ai-developers"
+        },
+        {
+          "label": "Hire App Developers",
+          "href": "/hire-us/app-developers"
+        }
+      ]
+    },
+    {
+      "label": "Solutions",
+      "href": "/solutions",
+      "children": [
+        {
+          "label": "Agentic AI",
+          "href": "/solutions/agentic-ai"
+        },
+        {
+          "label": "Vibe Coded Apps",
+          "href": "/solutions/vibe-coded-apps"
+        }
+      ]
+    },
+    {
+      "label": "Portfolios",
+      "href": "/portfolios"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact-us"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog"
+    }
+  ]
+}

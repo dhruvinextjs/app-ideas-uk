@@ -1,0 +1,30 @@
+.hero { padding: calc(var(--header-height) + 25px) 0 48px; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 40px; align-items: start; }
+
+.copy { padding-top: 8px; color: #fff; }
+
+.title {
+  margin-top: 36px;
+  font-size: clamp(2.25rem, 4.5vw, 4.05rem);
+  font-weight: 800; line-height: 1.14; letter-spacing: -0.005em;
+  white-space: pre-line;               /* makes the \n in the JSON a line break */
+  color: #fff;
+}
+.highlight { color: var(--color-accent); }
+
+.desc { max-width: 600px; margin-top: 16px; font-size: 1rem; line-height: 1.9; color: rgba(255, 255, 255, 0.92); }
+.desc strong { font-weight: 700; color: #fff; }
+
+@media (min-width: 1024px) {
+  .grid { grid-template-columns: minmax(0, 1fr) clamp(380px, 40vw, 554px); gap: 56px; }
+  .title { margin-top: 48px; }
+}
+@media (max-width: 1023px) {
+  .desc { max-width: none; }
+}
+@media (max-width: 639px) {
+  .hero { padding-bottom: 32px; }
+  .title { margin-top: 28px; }
+  .desc { line-height: 1.8; }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Client Testimonial",
+  "cta": { "label": "View More", "href": "/testimonials" },
+  "items": [
+    {
+      "id": "lloyd-medley",
+      "name": "Lloyd Medley",
+      "description": "We have designed and developed a website for his client, happy to work with him in future.",
+      "videoId": "",
+      "uploadDate": "2024-01-01",
+      "thumbnail": {
+        "src": "/images/testimonials/lloyd-medley.jpg",
+        "alt": "Lloyd Medley sharing his client testimonial video for The App Ideas"
+      }
+    },
+    {
+      "id": "roberto-valdovinos",
+      "name": "Roberto Valdovinos",
+      "description": "We had done a Food Ordering and Food Delivery app for this client.",
+      "videoId": "",
+      "uploadDate": "2024-01-01",
+      "thumbnail": {
+        "src": "/images/testimonials/roberto-valdovinos.jpg",
+        "alt": "Roberto Valdovinos sharing his client testimonial video for The App Ideas"
+      }
+    }
+  ]
+}

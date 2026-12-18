@@ -1,0 +1,16 @@
+.dark {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--color-text-on-dark);
+  background:
+    linear-gradient(180deg, rgba(42, 10, 76, 0.92) 0%, rgba(58, 15, 102, 0.78) 45%, rgba(42, 10, 76, 0.94) 100%),
+    var(--hero-bg, none) center / cover no-repeat,
+    var(--color-primary-900);
+}
+.dark::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(900px 420px at 70% 20%, rgba(140, 70, 200, 0.35), transparent 65%),
+    radial-gradient(700px 400px at 5% 95%, rgba(110, 40, 170, 0.3), transparent 65%);
+}

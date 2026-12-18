@@ -1,0 +1,54 @@
+{
+  "title": "Our Services",
+  "intro": "From intelligent AI systems and bespoke mobile apps to high-performing websites and digital marketing, our development services cover every stage of your digital journey. Build, launch and grow with one experienced technology partner.",
+  "items": [
+    {
+      "id": "ai-solutions",
+      "title": "AI Solutions",
+      "href": "/services/ai-solutions",
+      "icon": "/images/services/ai-solutions.svg",
+      "excerpt": "Intelligent AI systems that automate operations,…",
+      "description": "Intelligent AI systems that automate operations, improve decision-making and unlock new growth. Our **AI solutions** cover custom models, chatbots, voice agents and workflow automation built around your business."
+    },
+    {
+      "id": "mobile-app-development",
+      "title": "Mobile App Development",
+      "href": "/services/mobile-app-development",
+      "icon": "/images/services/mobile-app.svg",
+      "excerpt": "Bespoke iOS, Android and cross-platform applications…",
+      "description": "Bespoke iOS, Android and cross-platform applications designed for performance and engagement. Our **mobile app development services** take your idea from concept and design to launch and ongoing support."
+    },
+    {
+      "id": "web-development",
+      "title": "Web Development",
+      "href": "/services/web-development",
+      "icon": "/images/services/web-development.svg",
+      "excerpt": "We develop responsive websites, complex web applications…",
+      "description": "We develop responsive websites, complex web applications and digital platforms for businesses across industries. Our **web development services** combine intuitive interfaces, scalable architecture and reliable integrations to support performance, functionality and future growth."
+    },
+    {
+      "id": "ecommerce-web-development",
+      "title": "E-Commerce Web Development",
+      "href": "/services/ecommerce-web-development",
+      "icon": "/images/services/ecommerce.svg",
+      "excerpt": "Custom online stores and marketplaces designed to si…",
+      "description": "Custom online stores and marketplaces designed to simplify shopping and increase conversions. Our **e-commerce web development** covers secure checkout, catalogue management and seamless integrations."
+    },
+    {
+      "id": "digital-marketing",
+      "title": "Digital Marketing",
+      "href": "/services/digital-marketing",
+      "icon": "/images/services/digital-marketing.svg",
+      "excerpt": "Reach relevant audiences through strategic SEO, s…",
+      "description": "Reach relevant audiences through strategic SEO, social media and paid campaigns. Our **digital marketing services** turn traffic into measurable leads, sales and long-term brand growth."
+    },
+    {
+      "id": "graphic-design",
+      "title": "Graphic Design",
+      "href": "/services/graphic-design",
+      "icon": "/images/services/graphic-design.svg",
+      "excerpt": "Distinctive visual identities and purposeful designs tha…",
+      "description": "Distinctive visual identities and purposeful designs that make your brand memorable. Our **graphic design services** include logos, branding, social creatives and marketing collateral."
+    }
+  ]
+}

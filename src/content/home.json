@@ -1,0 +1,274 @@
+{
+  "seo": {
+    "title": "AI Development Agency for UK Businesses",
+    "description": "Bespoke AI development, intelligent automation and custom software that help UK businesses launch smarter products and scale with confidence.",
+    "path": "/"
+  },
+  "hero": {
+    "badge": "Next-Gen AI Agency",
+    "title": "From Ambitious Ideas to {Intelligent Digital Products}",
+    "description": "We deliver bespoke **AI development**, intelligent automation and custom software solutions that help UK businesses launch smarter products and scale with confidence.",
+    "cta": {
+      "label": "Book Free Strategy Call",
+      "href": "/contact-us"
+    },
+    "image": {
+      "src": "/images/dashboard.svg",
+      "alt": "Analytics dashboard built by The App Ideas",
+      "width": 560,
+      "height": 380
+    },
+    "chips": [
+      {
+        "icon": "Activity",
+        "title": "Data Analytics",
+        "subtitle": "Insights in Real-Time",
+        "position": "top"
+      },
+      {
+        "icon": "Bot",
+        "title": "AI Agent",
+        "subtitle": "Active & Processing",
+        "position": "left"
+      },
+      {
+        "icon": "Cpu",
+        "title": "LLM Integration",
+        "subtitle": "Successfully Connected",
+        "position": "bottom"
+      }
+    ],
+    "bgImage": "/images/hero-bg.svg"
+  },
+  "stats": [
+    {
+      "icon": "Briefcase",
+      "value": "10+",
+      "label": "Years Experience"
+    },
+    {
+      "icon": "Globe",
+      "value": "700+",
+      "label": "Projects Delivered"
+    },
+    {
+      "icon": "Users",
+      "value": "350+",
+      "label": "Clients Served"
+    },
+    {
+      "icon": "UserCheck",
+      "value": "150+",
+      "label": "Clients Testimonial"
+    }
+  ],
+  "trusted": {
+    "title": "Trusted by high-growth product teams",
+    "logos": [
+      {
+        "name": "Bolt",
+        "src": "/images/clients/bolt.svg"
+      },
+      {
+        "name": "Footnote",
+        "src": "/images/clients/footnote.svg"
+      },
+      {
+        "name": "Mindwheel",
+        "src": "/images/clients/mindwheel.svg"
+      },
+      {
+        "name": "Bravura",
+        "src": "/images/clients/bravura.svg"
+      },
+      {
+        "name": "Chef's Club Collective",
+        "src": "/images/clients/chefsclub.svg"
+      },
+      {
+        "name": "Snagpay",
+        "src": "/images/clients/snagpay.svg"
+      }
+    ]
+  },
+  "services": {
+    "ariaLabel": "Our AI solutions",
+    "items": [
+      {
+        "id": "agentic-ai",
+        "icon": "Mic",
+        "title": "Agentic AI",
+        "description": "From conversational voice agents to coordinated multi-agent systems, we build **agentic AI solutions** that reason, make decisions and execute complex tasks within your existing business environment.",
+        "cta": {
+          "label": "Explore Solutions",
+          "href": "/solutions/agentic-ai"
+        },
+        "image": {
+          "src": "/images/robot.svg",
+          "alt": "Friendly AI agent robot wearing a headset"
+        }
+      },
+      {
+        "id": "ai-chatbot",
+        "icon": "MessageSquare",
+        "title": "AI Chatbot",
+        "description": "Custom **AI chatbots** trained on your data that answer customers instantly, qualify leads and hand over to your team when it matters.",
+        "cta": {
+          "label": "Explore Solutions",
+          "href": "/services/ai-chatbot"
+        },
+        "image": {
+          "src": "/images/robot.svg",
+          "alt": "AI chatbot assistant"
+        }
+      },
+      {
+        "id": "ai-powered-apps",
+        "icon": "Smartphone",
+        "title": "AI Powered Apps",
+        "description": "Mobile and web apps with **AI built in** from day one — recommendations, vision, language and prediction that make your product feel smarter.",
+        "cta": {
+          "label": "Explore Solutions",
+          "href": "/services/ai-powered-apps"
+        },
+        "image": {
+          "src": "/images/robot.svg",
+          "alt": "AI powered app assistant"
+        }
+      },
+      {
+        "id": "ai-workflow-automation",
+        "icon": "Workflow",
+        "title": "AI Workflow Automation",
+        "description": "Remove repetitive work with **intelligent automation** that connects your tools, processes documents and keeps every workflow moving.",
+        "cta": {
+          "label": "Explore Solutions",
+          "href": "/services/ai-workflow-automation"
+        },
+        "image": {
+          "src": "/images/robot.svg",
+          "alt": "Workflow automation assistant"
+        }
+      },
+      {
+        "id": "vibe-coded-apps",
+        "icon": "Code",
+        "title": "Vibe Coded Apps and Website",
+        "description": "Launch faster with **vibe coded apps and websites** — rapid prototypes polished by senior engineers into production-ready products.",
+        "cta": {
+          "label": "Explore Solutions",
+          "href": "/solutions/vibe-coded-apps"
+        },
+        "image": {
+          "src": "/images/robot.svg",
+          "alt": "Vibe coding assistant"
+        }
+      }
+    ]
+  },
+  "onDemand": {
+    "title": "Top On-Demand Products We Offers",
+    "items": [
+      {
+        "id": "taxi",
+        "icon": "Car",
+        "label": "Taxi Solutions",
+        "heading": "Powering the Next Generation of {Urban Mobility}",
+        "description": "Launch your own ride-booking platform with our **taxi app development** solutions. From intelligent driver allocation and live journey tracking to dynamic fare calculation and digital payments, we build connected experiences for passengers, drivers and fleet operators.\n\nBring greater efficiency to every journey with AI-enabled route optimisation, demand forecasting and automated support. Tailor your platform to local transport requirements, operating models and passenger expectations.",
+        "features": [
+          {
+            "icon": "Motorbike",
+            "label": "Bike Riding"
+          },
+          {
+            "icon": "TaxiPhone",
+            "label": "Taxi Hailing"
+          },
+          {
+            "icon": "TukTuk",
+            "label": "Tuk-Tuk Sharing"
+          },
+          {
+            "icon": "CarFront",
+            "label": "Car Rental"
+          }
+        ]
+      },
+      {
+        "id": "delivery",
+        "icon": "Truck",
+        "label": "Delivery Solutions",
+        "heading": "Delivering Speed Across Every {Last Mile}",
+        "description": "Build a scalable on-demand platform with our **delivery app development** services. From smart order dispatch and real-time rider tracking to proof of delivery and secure payments, we create seamless experiences for customers, couriers and store owners.\n\nReduce delivery times and costs with AI-powered route planning, demand prediction and automated customer updates, tailored to your market and operating model.",
+        "features": [
+          {
+            "icon": "Utensils",
+            "label": "Food Delivery"
+          },
+          {
+            "icon": "ShoppingBag",
+            "label": "Grocery Delivery"
+          },
+          {
+            "icon": "Package",
+            "label": "Parcel Courier"
+          },
+          {
+            "icon": "Pill",
+            "label": "Medicine Delivery"
+          }
+        ]
+      },
+      {
+        "id": "multi-service",
+        "icon": "Cog",
+        "label": "Multi Service Solutions",
+        "heading": "One App for Every {Everyday Service}",
+        "description": "Launch a complete super-app with our **multi-service app development** expertise. Bring rides, deliveries, home services and bookings together in a single platform with unified wallets, smart provider matching and centralised admin control.\n\nGrow faster with modular features, AI-driven recommendations and analytics that help you add new services without rebuilding your product.",
+        "features": [
+          {
+            "icon": "Wrench",
+            "label": "Home Services"
+          },
+          {
+            "icon": "Sparkles",
+            "label": "Beauty & Wellness"
+          },
+          {
+            "icon": "CalendarCheck",
+            "label": "Appointments"
+          },
+          {
+            "icon": "Wallet",
+            "label": "Digital Wallet"
+          }
+        ]
+      },
+      {
+        "id": "popular",
+        "icon": "HandHelping",
+        "label": "Popular On-Demand Solutions",
+        "heading": "Trending On-Demand Ideas Ready to {Launch}",
+        "description": "Explore proven business models with our **on-demand app development** solutions. From grocery and laundry to healthcare and tutoring, we turn popular marketplace ideas into polished, scalable products.\n\nEvery solution is customisable, so you can add the features, integrations and branding that make your platform stand out.",
+        "features": [
+          {
+            "icon": "Stethoscope",
+            "label": "Doctor Booking"
+          },
+          {
+            "icon": "Shirt",
+            "label": "Laundry"
+          },
+          {
+            "icon": "GraduationCap",
+            "label": "Tutoring"
+          },
+          {
+            "icon": "Dumbbell",
+            "label": "Fitness"
+          }
+        ]
+      }
+    ]
+  }
+}

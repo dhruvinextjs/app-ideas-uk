@@ -1,0 +1,22 @@
+{
+  "about": {
+    "title": "About Us",
+    "subtitle": "App Development & Web Development Company",
+    "paragraphs": [
+      "With App Ideas, the best of Innovative Web and Mobile Solutions, unleash business potential! We lead web and mobile app development and can help your company grow with creative solutions. Our skills create captivating interfaces and experiences for cutting-edge digital solutions. Success comes from our talented site design, mobile app development, and design aesthetics teams. We create engaging user experiences, not software and we assess your needs and provide the best solutions at the best pricing.",
+      "Agile methods divide tasks into smaller milestones. This allows transparency and restricts adjustments, speeding up the process. We prioritise your vision and business objectives. App Ideas offers unique options. Explore how creativity and functionality may promote your online company. Join us, where every milestone is a project success metric and every solution shows our superiority!"
+    ],
+    "cta": { "label": "Find Out More", "href": "/about" }
+  },
+  "process": {
+    "title": "Our Process",
+    "steps": [
+      { "title": "Requirements Gathering & Analysis", "icon": "/images/process/requirements.svg" },
+      { "title": "Meetings &\nQ&A Session", "icon": "/images/process/meetings.svg" },
+      { "title": "Estimation & Proposal Making", "icon": "/images/process/estimation.svg" },
+      { "title": "Team Allocation & Project Setup", "icon": "/images/process/team.svg" },
+      { "title": "Regular Updates & Improvements", "icon": "/images/process/updates.svg" },
+      { "title": "Handover, Deployment & Support", "icon": "/images/process/support.svg" }
+    ]
+  }
+}

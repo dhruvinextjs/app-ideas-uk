@@ -1,0 +1,60 @@
+{
+  "title": "Work We Had Done",
+  "items": [
+    {
+      "id": "preg-app",
+      "title": "Preg. App",
+      "description": "A pregnancy tracking application that helps expectant mothers follow weekly developments, monitor their baby's growth and access personalised information throughout their pregnancy journey.",
+      "imagePosition": "right",
+      "overlayColor": "#b5321a",
+      "background": { "src": "/images/work/bg.svg" },
+      "phones": { "src": "/images/work/phones.svg", "alt": "Preg. App pregnancy tracking app screens on mobile phones" },
+      "badge": {
+        "variant": "stat",
+        "title": "100k+",
+        "subtitle": "Downloads",
+        "from": "#1b46b0",
+        "to": "#55aef8",
+        "angle": "45deg"
+      },
+      "stores": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.pregnancyapp",
+        "appStore": "https://apps.apple.com/us/app/odiseea-sarcinii-sarcina-ta/id1121566764"
+      }
+    },
+    {
+      "id": "yonn-app",
+      "title": "Yonn App",
+      "description": "An intuitive location-sharing app that simplifies finding and sharing addresses through a unique four-digit code, making everyday navigation easier and more accessible.",
+      "imagePosition": "left",
+      "overlayColor": "#4a1d78",
+      "background": { "src": "/images/work/bg.svg" },
+      "phones": { "src": "/images/work/phones.svg", "alt": "Yonn location-sharing app screens on mobile phones" },
+      "badge": {
+        "variant": "note",
+        "title": "7k+ Downloads &",
+        "subtitle": "Next emerging startups in Senegal",
+        "from": "#1e7fe0",
+        "to": "#3fc58a",
+        "angle": "90deg"
+      },
+      "stores": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.appideas.yonn",
+        "appStore": "https://apps.apple.com/us/app/yonn/id6446113149"
+      }
+    },
+    {
+      "id": "services-my-car",
+      "title": "Services my car",
+      "description": "An on-demand car servicing platform that allows vehicle owners to book services, track progress and pay securely, all from one convenient mobile app.",
+      "imagePosition": "right",
+      "overlayColor": "#1f7a3a",
+      "background": { "src": "/images/work/bg.svg" },
+      "phones": { "src": "/images/work/phones.svg", "alt": "Services my car on-demand car servicing app screens" },
+      "stores": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.servicemycar.android",
+        "appStore": "https://apps.apple.com/in/app/service-my-car/id1518751490"
+      }
+    }
+  ]
+}

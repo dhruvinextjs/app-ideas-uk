@@ -1,0 +1,98 @@
+/* ================= SECTION ================= */
+.section { padding: 72px 0 88px; background: #fdf7ff; }
+.head { max-width: 870px; margin-inline: auto; text-align: center; }
+.heading { display: inline-block; font-size: 1.375rem; font-weight: 600; line-height: 1.3; color: #111; }
+.heading::after {
+  content: ''; display: block; width: 132px; height: 3px; margin: 12px auto 0;
+  border-radius: 3px; background: #f7c820;
+}
+.intro { margin-top: 16px; font-size: 0.875rem; line-height: 1.75; color: #222; }
+.intro strong { font-weight: 700; }
+
+/* ================= LAYOUT (tabs overlap the dark panel) ================= */
+.wrap { max-width: 1160px; margin: 56px auto 0; }
+
+.layout {
+  --tab-w: 306px;        /* tab column width                 */
+  --gap: 61px;           /* space between tabs and text       */
+  --panel-left: 144px;   /* where the dark panel starts       */
+  --panel-pr: 38px;      /* right padding of the text         */
+  position: relative;
+  display: grid; grid-template-columns: var(--tab-w) minmax(0, 1fr); column-gap: var(--gap);
+  width: 72.5%; margin-left: 7.5%;       /* same position as the design (use margin-inline:auto to centre it) */
+  padding-block: 16px;
+}
+.bg { position: absolute; top: 0; bottom: 0; left: var(--panel-left); right: 0; z-index: 0; background: #34094c; }
+
+/* ================= TABS ================= */
+.tabs { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 18px; }
+
+.tab {
+  position: relative; display: flex; align-items: center; gap: 19px;
+  width: 100%; min-height: 67px; padding: 0 44px 0 23px; text-align: left;
+  background: #fff; border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(52, 9, 76, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.tabActive { background: radial-gradient(circle at 0% 100%, #e9adff 0%, #f4d8ff 38%, #ffffff 78%); }
+
+.icon { flex: none; width: 30px; height: 30px; object-fit: contain; transition: transform 0.3s ease; }
+.label { font-size: 1rem; font-weight: 600; line-height: 1.25; color: #111; }
+
+/* small arrow in a circle (top-right of each tab) */
+.go {
+  position: absolute; top: 11px; right: 13px;
+  display: grid; place-items: center; width: 19px; height: 19px;
+  color: #111; border: 1px solid #222; border-radius: 50%;
+  transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+.tabActive .go { transform: rotate(90deg); }     /* ↗ becomes ↘ on the active tab */
+
+.tab:focus-visible { outline: 2px solid #5b1a78; outline-offset: 3px; }
+
+@media (hover: hover) and (pointer: fine) {
+  .tab:hover { transform: translateX(5px); box-shadow: 0 10px 26px rgba(52, 9, 76, 0.24); }
+  .tab:hover .icon { transform: scale(1.1); }
+  .tab:hover .go { background: #34094c; border-color: #34094c; color: #fff; }
+}
+
+/* ================= PANELS ================= */
+.panels { position: relative; z-index: 1; display: grid; padding: 22px var(--panel-pr) 28px 0; color: #fff; }
+.panel {
+  grid-area: 1 / 1;
+  opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity 0.4s ease, transform 0.4s ease, visibility 0s linear 0.4s;
+}
+.panelActive { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+
+.panelTitle { font-size: 1.375rem; font-weight: 700; line-height: 1.3; color: #fff; }
+.panelBody { margin-top: 12px; }
+.panelBody p { font-size: 0.6875rem; line-height: 1.8; color: rgba(255, 255, 255, 0.96); }
+.panelBody p + p { margin-top: 20px; }
+.panelBody strong { font-weight: 700; }
+
+/* ================= RESPONSIVE ================= */
+@media (min-width: 900px) and (max-width: 1199px) {
+  .layout { --tab-w: 270px; --gap: 40px; --panel-left: 120px; width: 92%; margin-left: 4%; }
+}
+@media (min-width: 640px) and (max-width: 899px) {
+  .layout { --tab-w: 240px; --gap: 28px; --panel-left: 110px; --panel-pr: 24px; width: 100%; margin-left: 0; }
+  .panelBody p { font-size: 0.75rem; }
+}
+
+/* phones: tabs become a horizontal swipe row, panel goes below */
+@media (max-width: 639px) {
+  .section { padding: 56px 0 64px; }
+  .wrap { margin-top: 40px; }
+  .layout { display: block; width: 100%; margin: 0; padding: 0; }
+  .bg { display: none; }
+
+  .tabs {
+    flex-direction: row; gap: 12px; padding: 6px 2px 20px;
+    overflow-x: auto; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+  }
+  .tab { flex: 0 0 auto; width: 232px; scroll-snap-align: center; }
+
+  .panels { padding: 28px 22px 32px; background: #34094c; }
+  .panelBody p { font-size: 0.8125rem; }
+}

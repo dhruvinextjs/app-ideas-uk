@@ -1,0 +1,329 @@
+# Decap CMS — visual editor at  /admin
+# Content is saved as JSON files in src/content (Git based). Change `backend` for your hosting.
+backend:
+  name: github            # or: git-gateway (Netlify Identity)
+  repo: YOUR-GITHUB-USER/the-app-ideas
+  branch: main
+local_backend: true       # run `npx decap-server` + `npm run dev` to edit locally without login
+
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: pages
+    label: Pages
+    files:
+      - name: home
+        label: Home Page
+        file: src/content/home.json
+        fields:
+          - label: SEO (Google)
+            name: seo
+            widget: object
+            fields:
+              - {label: Page Title, name: title, widget: string, hint: "50-60 characters. Main keyword first."}
+              - {label: Meta Description, name: description, widget: text, hint: "140-160 characters."}
+              - {label: Path, name: path, widget: hidden, default: "/"}
+          - label: Hero Section
+            name: hero
+            widget: object
+            fields:
+              - {label: Background Image, name: bgImage, widget: image, choose_url: false}
+              - {label: Badge Text, name: badge, widget: string}
+              - {label: Title, name: title, widget: string, hint: "Put {curly brackets} around the words that should be yellow."}
+              - {label: Description, name: description, widget: text, hint: "Put **double stars** around words to make them bold."}
+              - label: Button
+                name: cta
+                widget: object
+                fields:
+                  - {label: Text, name: label, widget: string}
+                  - {label: Link, name: href, widget: string}
+              - label: Main Image
+                name: image
+                widget: object
+                fields:
+                  - {label: Image, name: src, widget: image, choose_url: false}
+                  - {label: Alt text (SEO), name: alt, widget: string}
+                  - {label: Width, name: width, widget: number, default: 560}
+                  - {label: Height, name: height, widget: number, default: 380}
+              - label: Floating Cards
+                name: chips
+                widget: list
+                fields:
+                  - {label: Icon, name: icon, widget: select, options: ["Activity", "ArrowDownRight", "ArrowRight", "ArrowUpRight", "Bot", "Briefcase", "CalendarCheck", "Car", "CarFront", "ChevronDown", "ChevronRight", "Code", "Cog", "Cpu", "Dumbbell", "Globe", "GraduationCap", "HandHelping", "Menu", "MessageSquare", "Mic", "Motorbike", "Package", "Pill", "Shirt", "ShoppingBag", "Smartphone", "Sparkles", "Stethoscope", "TaxiPhone", "Truck", "TukTuk", "UserCheck", "Users", "Utensils", "Wallet", "Workflow", "Wrench", "X"]}
+                  - {label: Title, name: title, widget: string}
+                  - {label: Subtitle, name: subtitle, widget: string}
+                  - {label: Position, name: position, widget: select, options: [top, left, bottom]}
+          - label: Numbers (Stats)
+            name: stats
+            widget: list
+            fields:
+              - {label: Icon, name: icon, widget: select, options: ["Activity", "ArrowDownRight", "ArrowRight", "ArrowUpRight", "Bot", "Briefcase", "CalendarCheck", "Car", "CarFront", "ChevronDown", "ChevronRight", "Code", "Cog", "Cpu", "Dumbbell", "Globe", "GraduationCap", "HandHelping", "Menu", "MessageSquare", "Mic", "Motorbike", "Package", "Pill", "Shirt", "ShoppingBag", "Smartphone", "Sparkles", "Stethoscope", "TaxiPhone", "Truck", "TukTuk", "UserCheck", "Users", "Utensils", "Wallet", "Workflow", "Wrench", "X"]}
+              - {label: Number, name: value, widget: string}
+              - {label: Label, name: label, widget: string}
+          - label: Trusted By (Logos)
+            name: trusted
+            widget: object
+            fields:
+              - {label: Title, name: title, widget: string}
+              - label: Logos
+                name: logos
+                widget: list
+                fields:
+                  - {label: Company Name, name: name, widget: string}
+                  - {label: Logo, name: src, widget: image, choose_url: false}
+          - label: Our AI Solutions (Tabs)
+            name: services
+            widget: object
+            fields:
+              - {label: Accessibility label, name: ariaLabel, widget: string}
+              - label: Tabs
+                name: items
+                widget: list
+                fields:
+                  - {label: ID (no spaces)  , name: id, widget: string}
+                  - {label: Icon, name: icon, widget: select, options: ["Activity", "ArrowDownRight", "ArrowRight", "ArrowUpRight", "Bot", "Briefcase", "CalendarCheck", "Car", "CarFront", "ChevronDown", "ChevronRight", "Code", "Cog", "Cpu", "Dumbbell", "Globe", "GraduationCap", "HandHelping", "Menu", "MessageSquare", "Mic", "Motorbike", "Package", "Pill", "Shirt", "ShoppingBag", "Smartphone", "Sparkles", "Stethoscope", "TaxiPhone", "Truck", "TukTuk", "UserCheck", "Users", "Utensils", "Wallet", "Workflow", "Wrench", "X"]}
+                  - {label: Title, name: title, widget: string}
+                  - {label: Description, name: description, widget: text, hint: "**bold** supported"}
+                  - label: Button
+                    name: cta
+                    widget: object
+                    fields:
+                      - {label: Text, name: label, widget: string}
+                      - {label: Link, name: href, widget: string}
+                  - label: Image
+                    name: image
+                    widget: object
+                    fields:
+                      - {label: Image, name: src, widget: image, choose_url: false}
+                      - {label: Alt text (SEO), name: alt, widget: string}
+          - label: Top On-Demand Products
+            name: onDemand
+            widget: object
+            fields:
+              - {label: Section Title, name: title, widget: string}
+              - label: Products
+                name: items
+                widget: list
+                fields:
+                  - {label: ID (no spaces), name: id, widget: string}
+                  - {label: Tab Icon, name: icon, widget: select, options: ["Activity", "ArrowDownRight", "ArrowRight", "ArrowUpRight", "Bot", "Briefcase", "CalendarCheck", "Car", "CarFront", "ChevronDown", "ChevronRight", "Code", "Cog", "Cpu", "Dumbbell", "Globe", "GraduationCap", "HandHelping", "Menu", "MessageSquare", "Mic", "Motorbike", "Package", "Pill", "Shirt", "ShoppingBag", "Smartphone", "Sparkles", "Stethoscope", "TaxiPhone", "Truck", "TukTuk", "UserCheck", "Users", "Utensils", "Wallet", "Workflow", "Wrench", "X"]}
+                  - {label: Tab Label, name: label, widget: string}
+                  - {label: Heading, name: heading, widget: string, hint: "{Yellow words} in curly brackets"}
+                  - {label: Description, name: description, widget: text, hint: "Blank line = new paragraph. **bold** supported."}
+                  - label: Icons Row
+                    name: features
+                    widget: list
+                    fields:
+                      - {label: Icon, name: icon, widget: select, options: ["Activity", "ArrowDownRight", "ArrowRight", "ArrowUpRight", "Bot", "Briefcase", "CalendarCheck", "Car", "CarFront", "ChevronDown", "ChevronRight", "Code", "Cog", "Cpu", "Dumbbell", "Globe", "GraduationCap", "HandHelping", "Menu", "MessageSquare", "Mic", "Motorbike", "Package", "Pill", "Shirt", "ShoppingBag", "Smartphone", "Sparkles", "Stethoscope", "TaxiPhone", "Truck", "TukTuk", "UserCheck", "Users", "Utensils", "Wallet", "Workflow", "Wrench", "X"]}
+                      - {label: Label, name: label, widget: string}
+
+              - name: testimonials
+        label: Client Testimonials (Home)
+        file: src/content/testimonials.json
+        fields:
+          - {label: Section Title, name: title, widget: string}
+          - label: View More Button
+            name: cta
+            widget: object
+            fields:
+              - {label: Text, name: label, widget: string}
+              - {label: Link, name: href, widget: string}
+          - label: Testimonials
+            name: items
+            widget: list
+            fields:
+              - {label: ID (no spaces), name: id, widget: string}
+              - {label: Client Name, name: name, widget: string}
+              - {label: Short Description, name: description, widget: text}
+              - {label: YouTube Video ID, name: videoId, widget: string, required: false, hint: "Only the ID. Example: youtube.com/watch?v=ABC123xyz -> ABC123xyz"}
+              - {label: Video Upload Date (SEO), name: uploadDate, widget: string, hint: "Format YYYY-MM-DD. Example 2024-05-20"}
+              - label: Video Thumbnail
+                name: thumbnail
+                widget: object
+                fields:
+                  - {label: Image (16:9, min 640x350), name: src, widget: image, choose_url: false}
+                  - {label: Alt text (SEO), name: alt, widget: string}
+
+              - name: blogs
+        label: Latest Blogs (Home)
+        file: src/content/blogs.json
+        fields:
+          - {label: Section Title, name: title, widget: string}
+          - label: Blog Posts
+            name: items
+            widget: list
+            fields:
+              - {label: ID (no spaces), name: id, widget: string}
+              - {label: URL Slug, name: slug, widget: string, hint: "Page link. Lowercase, use hyphens. Example: cost-to-develop-elearning-app"}
+              - {label: Title, name: title, widget: string}
+              - {label: Short Description, name: excerpt, widget: text, hint: "Max ~110 characters (2 lines)."}
+              - {label: Category Tag, name: category, widget: string}
+              - {label: Author, name: author, widget: string}
+              - {label: Published Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
+              - {label: Read Time (minutes), name: readTime, widget: number, value_type: int, min: 1}
+              - label: Image
+                name: image
+                widget: object
+                fields:
+                  - {label: Image (5:3, min 900x540), name: src, widget: image, choose_url: false}
+                  - {label: Alt text (SEO), name: alt, widget: string}
+
+              - name: footer
+        label: Footer (Contact banner, links, contact info)
+        file: src/content/footer.json
+        fields:
+          - label: Contact Banner (purple box above footer)
+            name: cta
+            widget: object
+            fields:
+              - label: Default (used on every page without its own text)
+                name: default
+                widget: object
+                fields:
+                  - {label: Text, name: text, widget: string}
+                  - label: Button
+                    name: button
+                    widget: object
+                    fields:
+                      - {label: Text, name: label, widget: string}
+                      - {label: Link, name: href, widget: string}
+              - label: Page-wise Text
+                name: pages
+                widget: list
+                required: false
+                fields:
+                  - {label: Page Path, name: path, widget: string, hint: "Example: /about  (must start with / and have no trailing slash)"}
+                  - {label: Text, name: text, widget: string}
+                  - label: Button
+                    name: button
+                    widget: object
+                    fields:
+                      - {label: Text, name: label, widget: string}
+                      - {label: Link, name: href, widget: string}
+          - label: Get In Touch
+            name: contact
+            widget: object
+            fields:
+              - {label: Title, name: title, widget: string}
+              - label: Address
+                name: address
+                widget: object
+                fields:
+                  - {label: Address shown in footer, name: display, widget: text}
+                  - {label: Street (SEO), name: street, widget: string}
+                  - {label: City (SEO), name: locality, widget: string}
+                  - {label: State (SEO), name: region, widget: string}
+                  - {label: Postal Code (SEO), name: postalCode, widget: string}
+                  - {label: Country Code (SEO), name: country, widget: string, default: "IN"}
+                  - {label: Google Maps Link, name: mapUrl, widget: string}
+              - {label: Email, name: email, widget: string}
+              - label: Phone
+                name: phone
+                widget: object
+                fields:
+                  - {label: Shown as, name: display, widget: string}
+                  - {label: Dial number (no spaces), name: value, widget: string, hint: "Example: +918866564279"}
+              - label: WhatsApp
+                name: whatsapp
+                widget: object
+                fields:
+                  - {label: Text, name: label, widget: string}
+                  - {label: Link, name: href, widget: string}
+              - label: Teams
+                name: teams
+                widget: object
+                fields:
+                  - {label: Text, name: label, widget: string}
+                  - {label: Link, name: href, widget: string}
+          - label: Link Columns (Quick Links, AI Powered Solutions, Services, Solutions)
+            name: columns
+            widget: list
+            fields:
+              - {label: ID (no spaces), name: id, widget: string}
+              - {label: Heading, name: title, widget: string}
+              - label: Links
+                name: links
+                widget: list
+                fields:
+                  - {label: Name, name: label, widget: string}
+                  - {label: Link, name: href, widget: string}
+          - label: On Demand Apps
+            name: onDemand
+            widget: object
+            fields:
+              - {label: Heading, name: title, widget: string}
+              - label: Links
+                name: links
+                widget: list
+                fields:
+                  - {label: Name, name: label, widget: string}
+                  - {label: Link, name: href, widget: string}
+          - label: Awards and Accolades
+            name: awards
+            widget: object
+            fields:
+              - {label: Heading, name: title, widget: string}
+              - label: Badges
+                name: items
+                widget: list
+                fields:
+                  - {label: Image (square, min 104x104), name: src, widget: image, choose_url: false}
+                  - {label: Alt text (SEO), name: alt, widget: string}
+                  - {label: Link (optional), name: href, widget: string, required: false}
+          - label: Follow Us
+            name: social
+            widget: object
+            fields:
+              - {label: Heading, name: title, widget: string}
+              - label: Social Icons
+                name: items
+                widget: list
+                fields:
+                  - {label: Icon, name: icon, widget: select, options: [facebook, instagram, twitter, youtube, linkedin, website, behance, pinterest]}
+                  - {label: Name (for screen readers), name: label, widget: string}
+                  - {label: Profile Link, name: href, widget: string}
+              - label: Site Map Button
+                name: siteMap
+                widget: object
+                fields:
+                  - {label: Text, name: label, widget: string}
+                  - {label: Link, name: href, widget: string}
+          - label: Disclaimer
+            name: disclaimer
+            widget: object
+            fields:
+              - {label: Heading, name: title, widget: string}
+              - {label: Text, name: text, widget: text}
+              - {label: Link Text, name: linkLabel, widget: string}
+              - {label: Link, name: href, widget: string}
+      - name: settings
+        label: Site Settings (Menu, Brand, SEO defaults)
+        file: src/content/settings.json
+        fields:
+          - {label: Site Name, name: name, widget: string}
+          - {label: Default Description, name: description, widget: text}
+          - {label: Email, name: email, widget: string}
+          - {label: Twitter Handle, name: twitterHandle, widget: string}
+          - {label: Logo, name: logo, widget: image, choose_url: false}
+          - {label: Default Share Image (1200x630), name: ogImage, widget: image, choose_url: false}
+          - {label: Social Profile URLs, name: social, widget: list, field: {label: URL, name: url, widget: string}, required: false}
+          - label: Header Button
+            name: headerCta
+            widget: object
+            fields:
+              - {label: Text, name: label, widget: string}
+              - {label: Link, name: href, widget: string}
+          - label: Menu
+            name: navigation
+            widget: list
+            fields:
+              - {label: Name, name: label, widget: string}
+              - {label: Link, name: href, widget: string}
+              - label: Dropdown Items
+                name: children
+                widget: list
+                required: false
+                fields:
+                  - {label: Name, name: label, widget: string}
+                  - {label: Link, name: href, widget: string}

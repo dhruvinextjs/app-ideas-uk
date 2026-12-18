@@ -1,0 +1,123 @@
+{
+  "cta": {
+    "default": {
+      "text": "Your Next Big Idea Starts with a Conversation.",
+      "button": { "label": "Contact Us", "href": "/contact-us" }
+    },
+    "pages": [
+        {
+    "path": "/about-us",
+    "text": "Would you like to execute any project?",
+    "button": { "label": "Request Free Demo", "href": "/contact-us" }
+  },
+      {
+        "path": "/portfolios",
+        "text": "Like What You See? Let's Build Your Project Next.",
+        "button": { "label": "Start a Project", "href": "/contact-us" }
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "address": {
+      "display": "FO-6, Raspan Arcade, Near Rajhans Cinema, Nikol-Naroda, Ahmedabad-382350.",
+      "street": "FO-6, Raspan Arcade, Near Rajhans Cinema, Nikol-Naroda",
+      "locality": "Ahmedabad",
+      "region": "Gujarat",
+      "postalCode": "382350",
+      "country": "IN",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Raspan+Arcade+Nikol+Naroda+Ahmedabad+382350"
+    },
+    "email": "contact@theappideas.com",
+    "phone": { "display": "+91 8866564279", "value": "+918866564279" },
+    "whatsapp": { "label": "WhatsApp Us", "href": "https://wa.me/918866564279" },
+    "teams": { "label": "Teams", "href": "https://teams.microsoft.com/l/chat/0/0?users=contact@theappideas.com" }
+  },
+  "columns": [
+    {
+      "id": "quick-links",
+      "title": "Quick Links",
+      "links": [
+        { "label": "Home", "href": "/" },
+        { "label": "About Us", "href": "/about" },
+        { "label": "Portfolio", "href": "/portfolios" },
+        { "label": "Blog", "href": "/blog" },
+        { "label": "Contact Us", "href": "/contact-us" },
+        { "label": "Testimonial", "href": "/testimonials" },
+        { "label": "Careers", "href": "/careers" }
+      ]
+    },
+    {
+      "id": "ai-solutions",
+      "title": "AI Powered Solutions",
+      "links": [
+        { "label": "Ai Voice Agent App", "href": "/services/ai-voice-agent-app" },
+        { "label": "Ai Chat Bot", "href": "/services/ai-chatbot" },
+        { "label": "Ai Powered Apps", "href": "/services/ai-powered-apps" },
+        { "label": "Ai Workflow Automation", "href": "/services/ai-workflow-automation" },
+        { "label": "Vibe Coded Apps and Websites", "href": "/solutions/vibe-coded-apps" }
+      ]
+    },
+    {
+      "id": "services",
+      "title": "Services",
+      "links": [
+        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
+        { "label": "IOT Development", "href": "/services/iot-development" },
+        { "label": "Web Design & Development", "href": "/services/web-design-development" },
+        { "label": "E-commerce Development", "href": "/services/ecommerce-development" },
+        { "label": "Hire A Developer", "href": "/hire-us" }
+      ]
+    },
+    {
+      "id": "solutions",
+      "title": "Solutions",
+      "links": [
+        { "label": "Dating App", "href": "/solutions/dating-app" },
+        { "label": "Driver Tracking App Solution", "href": "/solutions/driver-tracking-app" },
+        { "label": "E-Commerce App Solution", "href": "/solutions/ecommerce-app" },
+        { "label": "E-Learning App Solution", "href": "/solutions/e-learning-app" }
+      ]
+    }
+  ],
+  "onDemand": {
+    "title": "On Demand Apps",
+    "links": [
+      { "label": "Taxi Booking App", "href": "/solutions/taxi-booking-app" },
+      { "label": "Grocery Delivery App", "href": "/solutions/grocery-delivery-app" },
+      { "label": "Jewelry App", "href": "/solutions/jewelry-app" },
+      { "label": "Doctor Appointment Booking App", "href": "/solutions/doctor-appointment-booking-app" }
+    ]
+  },
+  "awards": {
+    "title": "Awards and Accolades",
+    "items": [
+      { "src": "/images/awards/clutch.png", "alt": "Clutch top app development company award", "href": "" },
+      { "src": "/images/awards/goodfirms.png", "alt": "GoodFirms top mobile app development company badge", "href": "" },
+      { "src": "/images/awards/freelancer.png", "alt": "Freelancer.com verified partner badge", "href": "" },
+      { "src": "/images/awards/peopleperhour.png", "alt": "PeoplePerHour top app developer badge", "href": "" },
+      { "src": "/images/awards/upwork.png", "alt": "Upwork top rated agency badge", "href": "" },
+      { "src": "/images/awards/development.png", "alt": "Top development company award badge", "href": "" }
+    ]
+  },
+  "social": {
+    "title": "Follow Us",
+    "items": [
+      { "icon": "facebook", "label": "Facebook", "href": "https://www.facebook.com/" },
+      { "icon": "instagram", "label": "Instagram", "href": "https://www.instagram.com/" },
+      { "icon": "twitter", "label": "Twitter", "href": "https://twitter.com/" },
+      { "icon": "youtube", "label": "YouTube", "href": "https://www.youtube.com/" },
+      { "icon": "linkedin", "label": "LinkedIn", "href": "https://www.linkedin.com/" },
+      { "icon": "website", "label": "Website", "href": "https://theappideas.com/" },
+      { "icon": "behance", "label": "Behance", "href": "https://www.behance.net/" },
+      { "icon": "pinterest", "label": "Pinterest", "href": "https://www.pinterest.com/" }
+    ],
+    "siteMap": { "label": "Site Map", "href": "/sitemap.xml" }
+  },
+  "disclaimer": {
+    "title": "Disclaimer",
+    "text": "Third-party brand names and trademarks are used for identification, reference, and descriptive purposes only. Verdant Paws is not affiliated with, sponsored by, or endorsed by any referenced brand unless explicitly stated.",
+    "linkLabel": "Read Full Disclaimer",
+    "href": "/disclaimer"
+  }
+}

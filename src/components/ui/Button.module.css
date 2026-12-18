@@ -1,0 +1,13 @@
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  border-radius: var(--radius-pill); font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.02em; white-space: nowrap;
+  transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition);
+}
+.accent { background: var(--color-accent); color: var(--color-on-accent); }
+.accent:hover { background: var(--color-accent-hover); transform: translateY(-2px); box-shadow: 0 8px 22px rgba(255, 198, 26, 0.35); }
+.accent:active { transform: translateY(0); }
+.sm { padding: 11px 20px; font-size: 0.75rem; }
+.md { padding: 15px 26px; font-size: 0.82rem; }
+.arrow { transition: transform var(--transition); }
+.btn:hover .arrow { transform: translateX(4px); }
